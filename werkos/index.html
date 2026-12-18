@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WerkOS — Download Lightweight Gaming Void Linux | VorwerkUa Studios</title>
+  <meta name="description" content="Download WerkOS Live ISO — lightweight gaming and security-focused Void Linux distribution with Linux 7.3 kernel, sched_ext, ntsync, LUKS2 + Btrfs, and Labwc/Openbox desktop.">
+  <link rel="canonical" href="https://vorwerkua-studios.github.io/werkos/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "WerkOS",
+    "operatingSystem": "Linux (x86_64)",
+    "applicationCategory": "OperatingSystem",
+    "url": "https://vorwerkua-studios.github.io/werkos/",
+    "downloadUrl": "https://github.com/VorwerkUa/WerkOS/releases/latest",
+    "publisher": { "@type": "Organization", "name": "VorwerkUa Studios", "url": "https://vorwerkua-studios.github.io/" }
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/"><span class="brand-dot"></span>VorwerkUa Studios</a>
+      <nav class="links">
+        <a href="/">Projects</a>
+        <a class="active" href="/werkos/">WerkOS</a>
+        <a href="/turbostream/">TurboStream</a>
+        <a href="/werklauncher/">WerkLauncher</a>
+        <a href="/mnemosyne/">Mnemosyne</a>
+        <a href="https://github.com/VorwerkUa/WerkOS" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero left">
+      <span class="pill ok" data-gh-version="VorwerkUa/WerkOS">Latest: v0.1.2</span>
+      <h1>WerkOS</h1>
+      <p class="lead">
+        Lightweight gaming &amp; security-focused Void Linux spin (glibc + runit + xbps) with Linux 7.3 kernel,
+        <code>sched_ext</code>, <code>ntsync</code>, LUKS2 + Btrfs encryption, Wine/Bottles, Flatpak Catalog, and a clean Windows-like Labwc/Openbox shell.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="#download">Download Live ISO</a>
+        <a class="btn" href="https://github.com/VorwerkUa/WerkOS" rel="noopener">Source on GitHub</a>
+        <a class="btn" href="https://github.com/VorwerkUa/WerkOS/releases" rel="noopener">All Releases</a>
+      </div>
+    </section>
+
+    <section id="download" data-gh-release="VorwerkUa/WerkOS">
+      <h2>Download / Завантаження (x86_64 Live ISO)</h2>
+      <p style="color:var(--muted);margin-top:0;">
+        Because GitHub limits individual release assets to &lt; 2 GiB, the Live ISO is split into 3 parts. Download all parts and the SHA-256 checksum into the same folder.
+      </p>
+      <div class="dl-list">
+        <div class="dl-item">
+          <div><div class="dl-name">werkos-universal-x86_64-20261215.iso.part01</div><div class="dl-meta">1.40 GB · v0.1.2</div></div>
+          <a class="btn primary" href="https://github.com/VorwerkUa/WerkOS/releases/download/v0.1.2/werkos-universal-x86_64-20261215.iso.part01" rel="noopener">Download</a>
+        </div>
+        <div class="dl-item">
+          <div><div class="dl-name">werkos-universal-x86_64-20261215.iso.part02</div><div class="dl-meta">1.40 GB · v0.1.2</div></div>
+          <a class="btn primary" href="https://github.com/VorwerkUa/WerkOS/releases/download/v0.1.2/werkos-universal-x86_64-20261215.iso.part02" rel="noopener">Download</a>
+        </div>
+        <div class="dl-item">
+          <div><div class="dl-name">werkos-universal-x86_64-20261215.iso.part03</div><div class="dl-meta">1.06 GB · v0.1.2</div></div>
+          <a class="btn primary" href="https://github.com/VorwerkUa/WerkOS/releases/download/v0.1.2/werkos-universal-x86_64-20261215.iso.part03" rel="noopener">Download</a>
+        </div>
+        <div class="dl-item">
+          <div><div class="dl-name">werkos-universal-x86_64-20261215.iso.sha256</div><div class="dl-meta">SHA-256 checksum · v0.1.2</div></div>
+          <a class="btn" href="https://github.com/VorwerkUa/WerkOS/releases/download/v0.1.2/werkos-universal-x86_64-20261215.iso.sha256" rel="noopener">Checksum</a>
+        </div>
+      </div>
+
+      <h3>Reassemble &amp; Verify ISO</h3>
+      <pre><code># Linux / macOS:
+cat werkos-universal-x86_64-20261215.iso.part0* > werkos-universal-x86_64-20261215.iso
+sha256sum -c werkos-universal-x86_64-20261215.iso.sha256
+
+# Windows (cmd):
+copy /b werkos-universal-x86_64-20261215.iso.part01+werkos-universal-x86_64-20261215.iso.part02+werkos-universal-x86_64-20261215.iso.part03 werkos-universal-x86_64-20261215.iso</code></pre>
+    </section>
+
+    <section>
+      <h2>Key Features</h2>
+      <div class="grid">
+        <div class="card"><h3>Gaming Kernel</h3><p>Linux 7.3.x upstream with <code>sched_ext</code> schedulers and <code>ntsync</code> for responsive Wine / Proton gaming.</p></div>
+        <div class="card"><h3>Security Hardening</h3><p>LUKS2 full-disk encryption + Btrfs subvolumes, minimal <code>runit</code> services, and hardened defaults.</p></div>
+        <div class="card"><h3>Built-in Software Catalog</h3><p>Ready-to-use WerkOS Software catalog for Wine/Bottles and Flatpak apps with a familiar dark amber UI.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><a href="/">← Back to VorwerkUa Studios</a> · <a href="https://github.com/VorwerkUa/WerkOS" rel="noopener">GitHub</a></div></footer>
+  <script src="/assets/releases.js"></script>
+</body>
+</html>

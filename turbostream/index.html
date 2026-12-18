@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TurboStream — Download Low-Latency Encrypted Game Streaming | VorwerkUa Studios</title>
+  <meta name="description" content="Download TurboStream for Windows (Host &amp; Client) and Linux (Client). Low-latency ChaCha20-Poly1305 encrypted remote desktop and game streaming in Rust with NVENC, Windows MFT, and SudoVDA virtual display.">
+  <link rel="canonical" href="https://vorwerkua-studios.github.io/turbostream/">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "TurboStream",
+    "operatingSystem": "Windows, Linux",
+    "applicationCategory": "UtilitiesApplication",
+    "softwareVersion": "0.4.0",
+    "url": "https://vorwerkua-studios.github.io/turbostream/",
+    "downloadUrl": "https://github.com/VorwerkUa-Studios/TurboStream/releases/latest",
+    "publisher": { "@type": "Organization", "name": "VorwerkUa Studios", "url": "https://vorwerkua-studios.github.io/" }
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/"><span class="brand-dot"></span>VorwerkUa Studios</a>
+      <nav class="links">
+        <a href="/">Projects</a>
+        <a href="/werkos/">WerkOS</a>
+        <a class="active" href="/turbostream/">TurboStream</a>
+        <a href="/werklauncher/">WerkLauncher</a>
+        <a href="/mnemosyne/">Mnemosyne</a>
+        <a href="https://github.com/VorwerkUa-Studios/TurboStream" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero left">
+      <span class="pill ok" data-gh-version="VorwerkUa-Studios/TurboStream">Latest: v0.4.0</span>
+      <h1>TurboStream</h1>
+      <p class="lead">
+        Low-latency, end-to-end encrypted remote desktop &amp; game streaming written in Rust.
+        Windows Host runs on both NVIDIA (dynamic NVENC) and AMD/Intel (Windows MFT), with optional SudoVDA dynamic virtual displays.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="#download">Download</a>
+        <a class="btn" href="https://github.com/VorwerkUa-Studios/TurboStream" rel="noopener">Source on GitHub</a>
+        <a class="btn" href="https://github.com/VorwerkUa-Studios/TurboStream/releases" rel="noopener">Release Notes</a>
+      </div>
+    </section>
+
+    <section id="download" data-gh-release="VorwerkUa-Studios/TurboStream">
+      <h2>Download / Завантаження</h2>
+      <div class="dl-list">
+        <div class="dl-item">
+          <div><div class="dl-name">TurboStream-Setup.exe</div><div class="dl-meta">28.5 MB · Windows x64 (Host + Client + offline VC++ Runtime)</div></div>
+          <a class="btn primary" href="https://github.com/VorwerkUa-Studios/TurboStream/releases/download/v0.4.0/TurboStream-Setup.exe" rel="noopener">Download</a>
+        </div>
+        <div class="dl-item">
+          <div><div class="dl-name">TurboStream-Linux-ubuntu24.04.tar.gz</div><div class="dl-meta">6.7 MB · Linux Client (FFmpeg 6 / libavcodec.so.60)</div></div>
+          <a class="btn primary" href="https://github.com/VorwerkUa-Studios/TurboStream/releases/download/v0.4.0/TurboStream-Linux-ubuntu24.04.tar.gz" rel="noopener">Download</a>
+        </div>
+        <div class="dl-item">
+          <div><div class="dl-name">TurboStream-Linux-ubuntu22.04.tar.gz</div><div class="dl-meta">6.6 MB · Linux Client (FFmpeg 4.4 / libavcodec.so.58)</div></div>
+          <a class="btn" href="https://github.com/VorwerkUa-Studios/TurboStream/releases/download/v0.4.0/TurboStream-Linux-ubuntu22.04.tar.gz" rel="noopener">Download</a>
+        </div>
+      </div>
+
+      <h3>Linux Quick Install</h3>
+      <pre><code>tar -xzf TurboStream-Linux-ubuntu24.04.tar.gz
+cd turbostream-linux
+./install.sh</code></pre>
+    </section>
+
+    <section>
+      <h2>Highlights</h2>
+      <div class="grid">
+        <div class="card"><h3>End-to-End Encrypted</h3><p>6-digit one-time PIN pairing, mutual HMAC-SHA256 handshake (v4), and ChaCha20-Poly1305 AEAD with 1024-packet anti-replay window.</p></div>
+        <div class="card"><h3>Dynamic Virtual Monitor</h3><p>Integrates with <a href="https://github.com/SudoMaker/SudoVDA" rel="noopener">SudoVDA</a> to spawn a virtual monitor matching each client's exact resolution and refresh rate.</p></div>
+        <div class="card"><h3>Hardware Auto-Select</h3><p>Separates true hardware decoders (NVDEC, VA-API, Vulkan Video, Media Foundation) from software fallbacks so Auto stays smooth on old and new hardware.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Stream Shortcuts</h2>
+      <table>
+        <thead><tr><th>Shortcut</th><th>Action</th></tr></thead>
+        <tbody>
+          <tr><td><code>Ctrl+Alt+Q</code></td><td>Exit stream</td></tr>
+          <tr><td><code>Shift+F11</code> / <code>Ctrl+F11</code></td><td>Toggle fullscreen / windowed</td></tr>
+          <tr><td><code>Ctrl+Alt+M</code></td><td>Toggle relative / absolute mouse</td></tr>
+          <tr><td><code>Ctrl+Alt+G</code></td><td>Toggle keyboard grab</td></tr>
+          <tr><td><code>Ctrl+Alt+U</code></td><td>Mute / unmute microphone</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><a href="/">← Back to VorwerkUa Studios</a> · <a href="https://github.com/VorwerkUa-Studios/TurboStream" rel="noopener">GitHub</a></div></footer>
+  <script src="/assets/releases.js"></script>
+</body>
+</html>
